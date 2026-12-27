@@ -1,0 +1,33 @@
+{
+ "n": 5034,
+ "name": "Original Characters Curator",
+ "function": "original characters curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#5390d9",
+ "layout": "atelier",
+ "port": 50340,
+ "defaults": [
+  42.0,
+  10.5,
+  2.0,
+  7.0
+ ],
+ "result": [
+  31.5,
+  4.5,
+  24.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (original characters)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"48\" cy=\"40\" r=\"17\" fill=\"none\" stroke=\"#5390d9\" stroke-width=\"6\"/><circle cx=\"42\" cy=\"37\" r=\"3\" fill=\"#5390d9\"/><circle cx=\"55\" cy=\"37\" r=\"3\" fill=\"#5390d9\"/><path d=\"M40 49 q8 7 16 0 M30 96 q4-26 18-26 q14 0 18 26 M84 34 l5 12 12 2-9 8 3 12-11-7-11 7 3-12-9-8 12-2 Z\" fill=\"none\" stroke=\"#5390d9\" stroke-width=\"5\" stroke-linejoin=\"round\"/></svg>"
+}
